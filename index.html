@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mug Shop — handmade ceramics for everyday rituals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mug" viewBox="0 0 150 120">
+    <ellipse cx="68" cy="110" rx="40" ry="4" fill="#000" opacity=".12" />
+    <path d="M28 32 L28 84 Q28 104 52 106 L84 106 Q108 104 108 84 L108 32 Z" fill="currentColor" />
+    <path d="M108 42 Q138 42 138 64 Q138 84 108 84" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" />
+    <ellipse cx="68" cy="32" rx="40" ry="7" fill="currentColor" />
+    <ellipse cx="68" cy="32" rx="40" ry="7" fill="#000" opacity=".18" />
+    <ellipse cx="68" cy="31" rx="33" ry="4.5" fill="#2c1d12" opacity=".8" />
+  </symbol>
+  <symbol id="steam" viewBox="0 0 60 40">
+    <path d="M14 36 C 8 28, 20 22, 14 14 S 8 4, 14 0" fill="none" stroke="#b6ada0" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+    <path d="M30 36 C 24 28, 36 22, 30 14 S 24 4, 30 0" fill="none" stroke="#b6ada0" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+    <path d="M46 36 C 40 28, 52 22, 46 14 S 40 4, 46 0" fill="none" stroke="#b6ada0" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+  </symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap header-wrap">
+    <a class="brand" href="#" aria-label="Mug Shop home">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__name">Mug<span>Shop</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#shop">Shop</a>
+      <a href="#">Collections</a>
+      <a href="#">Journal</a>
+      <a href="#">About</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+        <path d="M5 7h14l-1.5 11.2A2 2 0 0 1 15.5 20H8.5A2 2 0 0 1 6.5 18.2L5 7z" />
+        <path d="M9 7V5.5a3 3 0 0 1 6 0V7" />
+      </svg>
+      <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="intro wrap">
+    <p class="eyebrow">New in stock · Spring '26</p>
+    <h1>Mugs for slow mornings<br /><em>and long afternoons.</em></h1>
+    <p class="lede">Eight new pieces from the studio. Hand-finished, dishwasher-safe, and built for the daily ritual.</p>
+  </section>
+
+  <section class="filters wrap" id="shop">
+    <button class="chip is-active" data-filter="all">All <span>8</span></button>
+    <button class="chip" data-filter="ceramic">Ceramic <span>5</span></button>
+    <button class="chip" data-filter="glass">Glass <span>1</span></button>
+    <button class="chip" data-filter="travel">Travel <span>2</span></button>
+    <button class="chip" data-filter="limited">Limited <span>2</span></button>
+  </section>
+
+  <section class="grid wrap" id="grid">
+
+    <article class="card" data-id="daybreak" data-category="ceramic" style="--mug-color:#d8c4a3">
+      <div class="card__media">
+        <svg class="steam-svg" viewBox="0 0 60 40" aria-hidden="true"><use href="#steam"/></svg>
+        <svg class="mug-svg" viewBox="0 0 150 120" aria-hidden="true"><use href="#mug"/></svg>
+      </div>
+      <div class="card__body">
+        <div class="card__head">
+          <h3 class="card__name">Daybreak</h3>
+          <span class="card__price" data-price="24">$24</span>
+        </div>
+        <p class="card__desc">A simple, sturdy ceramic mug in a soft matte glaze. The one you reach for first.</p>
+        <div class="card__meta">
+          <div class="swatches" role="radiogroup" aria-label="Color">
+            <button class="swatch is-selected" style="--c:#d8c4a3" data-mug="#d8c4a3" aria-label="Cream"></button>
+            <button class="swatch" style="--c:#8aa28a" data-mug="#8aa28a" aria-label="Sage"></button>
+            <button class="swatch" style="--c:#3a3a3a" data-mug="#3a3a3a" aria-label="Charcoal"></button>
+          </div>
+          <label class="size">
+            <select>
+              <option>12oz</option>
+              <option>16oz</option>
+            </select>
+          </label>
+        </div>
+        <button class="add-btn">Add to cart<span class="add-btn__icon">+</span></button>
+      </div>
+    </article>
+
+    <article class="card" data-id="stoneware" data-category="ceramic limited" style="--mug-color:#b96e4e">
+      <div class="card__media">
+        <span class="card__badge">Limited</span>
+        <svg class="steam-svg" viewBox="0 0 60 40" aria-hidden="true"><use href="#steam"/></svg>
+        <svg class="mug-svg" viewBox="0 0 150 120" aria-hidden="true"><use href="#mug"/></svg>
+      </div>
+      <div class="card__body">
+        <div class="card__head">
+          <h3 class="card__name">Stoneware No. 4</h3>
+          <span class="card__price" data-price="42">$42</span>
+        </div>
+        <p class="card__desc">Hand-thrown on the wheel — no two alike. Each piece is signed, numbered, and quietly imperfect.</p>
+        <div class="card__meta">
+          <div class="swatches" role="radiogroup" aria-label="Color">
+            <button class="swatch is-selected" style="--c:#b96e4e" data-mug="#b96e4e" aria-label="Terracotta"></button>
+            <button class="swatch" style="--c:#efe6d8" data-mug="#efe6d8" aria-label="Bone"></button>
+          </div>
+          <label class="size">
+            <select>
+              <option>10oz</option>
+            </select>
+          </label>
+        </div>
+        <button class="add-btn">Add to cart<span class="add-btn__icon">+</span></button>
+      </div>
+    </article>
+
+    <article class="card" data-id="pico" data-category="ceramic" style="--mug-color:#f3ece1">
+      <div class="card__media">
+        <svg class="steam-svg" viewBox="0 0 60 40" aria-hidden="true"><use href="#steam"/></svg>
+        <svg class="mug-svg" viewBox="0 0 150 120" aria-hidden="true"><use href="#mug"/></svg>
+      </div>
+      <div class="card__body">
+        <div class="card__head">
+          <h3 class="card__name">Pico Espresso</h3>
+          <span class="card__price" data-price="28">$28</span>
+        </div>
+        <p class="card__desc">A pair of petite cups for after-dinner sips. Sold as a set of two.</p>
+        <div class="card__meta">
+          <div class="swatches" role="radiogroup" aria-label="Color">
+            <button class="swatch is-selected" style="--c:#f3ece1" data-mug="#f3ece1" aria-label="Shell"></button>
+            <button class="swatch" style="--c:#1f1d1a" data-mug="#1f1d1a" aria-label="Ink"></button>
+          </div>
+          <label class="size">
+            <select>
+              <option>3oz</option>
+            </select>
+          </label>
+        </div>
+        <button class="add-btn">Add to cart<span class="add-btn__icon">+</span></button>
+      </div>
+    </article>
+
+    <article class="card" data-id="wayfarer" data-category="travel" style="--mug-color:#2d4a3a">
+      <div class="card__media">
+        <span class="card__badge card__badge--new">New</span>
+        <svg class="mug-svg" viewBox="0 0 150 120" aria-hidden="true"><use href="#mug"/></svg>
+      </div>
+      <div class="card__body">
+        <div class="card__head">
+          <h3 class="card__name">Wayfarer Tumbler</h3>
+          <span class="card__price" data-price="38">$38</span>
+        </div>
+        <p class="card__desc">Vacuum-insulated stainless steel. Keeps hot for six hours, cold for twelve.</p>
+        <div class="card__meta">
+          <div class="swatches" role="radiogroup" aria-label="Color">
+            <button class="swatch is-selected" style="--c:#2d4a3a" data-mug="#2d4a3a" aria-label="Forest"></button>
+            <button class="swatch" style="--c:#c9b896" data-mug="#c9b896" aria-label="Sand"></button>
+            <button class="swatch" style="--c:#4a4e57" data-mug="#4a4e57" aria-label="Slate"></button>
+          </div>
+          <label class="size">
+            <select>
+              <option>16oz</option>
+              <option>20oz</option>
+            </select>
+          </label>
+        </div>
+        <button class="add-btn">Add to cart<span class="add-btn__icon">+</span></button>
+      </div>
+    </article>
+
+    <article class="card" data-id="diner" data-category="ceramic" style="--mug-color:#f3eee5">
+      <div class="card__media">
+        <svg class="steam-svg" viewBox="0 0 60 40" aria-hidden="true"><use href="#steam"/></svg>
+        <svg class="mug-svg" viewBox="0 0 150 120" aria-hidden="true"><use href="#mug"/></svg>
+      </div>
+      <div class="card__body">
+        <div class="card__head">
+          <h3 class="card__name">Diner Classic</h3>
+          <span class="card__price" data-price="18">$18</span>
+        </div>
+        <p class="card__desc">The heavy-bottomed classic from every roadside booth. Rugged, reliable, refillable.</p>
+        <div class="card__meta">
+          <div class="swatches" role="radiogroup" aria-label="Color">
+            <button class="swatch is-selected" style="--c:#f3eee5" data-mug="#f3eee5" aria-label="Diner white"></button>
+          </div>
+          <label class="size">
+            <select>
+              <option>14oz</option>
+            </select>
+          </label>
+        </div>
+        <button class="add-btn">Add to cart<span class="add-btn__icon">+</span></button>
+      </div>
+    </article>
+
+    <article class="card" data-id="atelier" data-category="glass" style="--mug-color:#cad6d8">
+      <div class="card__media">
+        <svg class="steam-svg" viewBox="0 0 60 40" aria-hidden="true"><use href="#steam"/></svg>
+        <svg class="mug-svg" viewBox="0 0 150 120" aria-hidden="true"><use href="#mug"/></svg>
+      </div>
+      <div class="card__body">
+        <div class="card__head">
+          <h3 class="card__name">Atelier Glass</h3>
+          <span class="card__price" data-price="32">$32</span>
+        </div>
+        <p class="card__desc">Double-walled borosilicate. Watch your oat-milk pour bloom into the coffee in slow motion.</p>
+        <div class="card__meta">
+          <div class="swatches" role="radiogroup" aria-label="Color">
+            <button class="swatch is-selected" style="--c:#cad6d8" data-mug="#cad6d8" aria-label="Clear"></button>
+          </div>
+          <label class="size">
+            <select>
+              <option>8oz</option>
+              <option>12oz</option>
+            </select>
+          </label>
+        </div>
+        <button class="add-btn">Add to cart<span class="add-btn__icon">+</span></button>
+      </div>
+    </article>
+
+    <article class="card" data-id="outpost" data-category="travel" style="--mug-color:#f4ede0">
+      <div class="card__media">
+        <svg class="steam-svg" viewBox="0 0 60 40" aria-hidden="true"><use href="#steam"/></svg>
+        <svg class="mug-svg" viewBox="0 0 150 120" aria-hidden="true"><use href="#mug"/></svg>
+      </div>
+      <div class="card__body">
+        <div class="card__head">
+          <h3 class="card__name">Outpost Enamel</h3>
+          <span class="card__price" data-price="22">$22</span>
+        </div>
+        <p class="card__desc">Speckled enamel over steel. Made for the campfire and the kitchen sink alike.</p>
+        <div class="card__meta">
+          <div class="swatches" role="radiogroup" aria-label="Color">
+            <button class="swatch is-selected" style="--c:#f4ede0" data-mug="#f4ede0" aria-label="Speckled white"></button>
+            <button class="swatch" style="--c:#1e3a5f" data-mug="#1e3a5f" aria-label="Navy"></button>
+          </div>
+          <label class="size">
+            <select>
+              <option>12oz</option>
+            </select>
+          </label>
+        </div>
+        <button class="add-btn">Add to cart<span class="add-btn__icon">+</span></button>
+      </div>
+    </article>
+
+    <article class="card" data-id="aulait" data-category="ceramic limited" style="--mug-color:#ead8b8">
+      <div class="card__media">
+        <span class="card__badge">Few left</span>
+        <svg class="steam-svg" viewBox="0 0 60 40" aria-hidden="true"><use href="#steam"/></svg>
+        <svg class="mug-svg" viewBox="0 0 150 120" aria-hidden="true"><use href="#mug"/></svg>
+      </div>
+      <div class="card__body">
+        <div class="card__head">
+          <h3 class="card__name">Café au Lait Bowl</h3>
+          <span class="card__price" data-price="34">$34</span>
+        </div>
+        <p class="card__desc">An oversized, French-style bowl — for café au lait, for cereal, for anything worth cradling.</p>
+        <div class="card__meta">
+          <div class="swatches" role="radiogroup" aria-label="Color">
+            <button class="swatch is-selected" style="--c:#ead8b8" data-mug="#ead8b8" aria-label="Cream"></button>
+            <button class="swatch" style="--c:#b96e4e" data-mug="#b96e4e" aria-label="Terracotta"></button>
+          </div>
+          <label class="size">
+            <select>
+              <option>18oz</option>
+            </select>
+          </label>
+        </div>
+        <button class="add-btn">Add to cart<span class="add-btn__icon">+</span></button>
+      </div>
+    </article>
+
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-wrap">
+    <p>© Mug Shop Studio · Made for the CodePen Challenge.</p>
+    <p>Free shipping over $50 · 30-day returns</p>
+  </div>
+</footer>
+
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping cart">
+  <div class="cart-head">
+    <h2>Your cart</h2>
+    <button class="cart-close" id="cartClose" aria-label="Close cart">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty">Your cart is empty.<br /><span>Pick a mug to get started.</span></p>
+  </div>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Subtotal</span><span id="cartTotal">$0</span></div>
+    <button class="checkout-btn">Checkout</button>
+    <p class="cart-note">Shipping &amp; taxes calculated at checkout.</p>
+  </div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
